@@ -100,7 +100,6 @@ Annualised Return, Annualised Volatility, Sharpe (rf=5%), Sortino, Max Drawdown,
 Key parameters in `crypto_crush/config.py`:
 
 ```python
-ETHERSCAN_API_KEY    = "your-key"
 HISTORY_DAYS         = 180
 LP_VOL_ENTRY_PCTILE  = 40     # enter LP when vol below this percentile
 LP_VOL_EXIT_MULT     = 1.8    # exit when vol spikes this multiple
